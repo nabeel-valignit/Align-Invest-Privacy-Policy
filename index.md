@@ -32,3 +32,17 @@ Last Updated: February 12, 2026
 
 7. Changes to This Policy
    We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
+
+## **Account Deletion**
+
+Users have the right to request the deletion of their account and associated data.
+To initiate a deletion request, please:
+
+1. **Email us** at: [Your Support Email]
+2. **Subject Line:** Account Deletion Request - [Your App Name]
+3. **Information to include:** Your registered email address or phone number.
+
+**Data Retention:** Upon request, we will delete your personal identification data. However, as a fintech
+application, we may be required by financial regulations to retain certain transaction
+records and identity verification data for a specific period (e.g., 5-7 years) for
+compliance, security, and fraud prevention purposes.
